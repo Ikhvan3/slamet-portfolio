@@ -22,17 +22,18 @@ export default function Hero() {
             Slamet Ikhvan Nurhana Rifki
           </h1>
           <h2 className='mt-5 text-2xl font-semibold text-[var(--text-primary)] md:text-2xl'>
-            Software Developer
+            Software Engineer
           </h2>
           <p className='mt-2 text-lg text-[var(--primary)]'>
-            Mobile & Web Development
+            Flutter & Laravel Developer | IT Support
           </p>
 
           <p className='mt-7 max-w-2xl text-base leading-8 text-[var(--text-secondary)] md:text-lg'>
-            Lulusan Sistem Informasi yang berfokus pada pengembangan aplikasi
-            mobile dan website. Berpengalaman menggunakan Flutter, Kotlin,
-            Laravel, PHP, Firebase, dan teknologi modern untuk membangun
-            aplikasi yang responsif, terstruktur, dan mudah digunakan.
+            Lulusan Sistem Informasi yang mengembangkan aplikasi mobile dengan
+            Flutter dan sistem web dengan Laravel. Pengalaman sebagai IT Intern
+            di PT Perkebunan Nusantara I Regional 3 mencakup maintenance
+            jaringan dan hardware, troubleshooting, serta pengembangan sistem
+            internal perusahaan.
           </p>
 
           <div className='mt-9 flex flex-wrap gap-4'>
@@ -72,7 +73,7 @@ export default function Hero() {
             <div className='absolute -inset-3 rounded-3xl border border-[var(--border)] bg-[var(--surface-muted)]' />
 
             <Image
-              src='/profile.png'
+              src='/profile.jpg'
               alt='Potret Slamet Ikhvan Nurhana Rifki'
               width={380}
               height={380}

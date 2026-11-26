@@ -5,13 +5,13 @@ import { skillGroups } from '@/data/skills';
 
 const profileFacts = {
   name: 'Slamet Ikhvan Nurhana Rifki',
-  role: 'Software Developer',
-  focus: 'Mobile & Web Development',
-  education: 'Sistem Informasi, Universitas Dian Nuswantoro',
+  role: 'Software Engineer | Flutter & Laravel Developer',
+  focus: 'Mobile & Web Development serta IT Support',
+  education: 'S1 Sistem Informasi, Universitas Dian Nuswantoro (Sep 2022 - April 2026)',
   gpa: '3.76',
-  primaryFocus: 'Mobile Development',
+  primaryFocus: 'Pengembangan aplikasi mobile (Flutter) dan web (Laravel)',
   additionalCompetence:
-    'Web Development, backend integration, dan desain antarmuka aplikasi',
+    'Integrasi backend dan REST API, analisis sistem, pengujian perangkat lunak (functional testing, UAT), serta dukungan operasional IT: maintenance jaringan dan hardware, troubleshooting, monitoring issue SAP',
   availability:
     'Terbuka untuk kesempatan magang, pekerjaan, kolaborasi proyek, dan pengembangan aplikasi mobile maupun website.',
   contact: [

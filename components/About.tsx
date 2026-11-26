@@ -26,12 +26,16 @@ export default function About() {
 
         <div className='max-w-4xl'>
           <p className='text-lg leading-8 text-[var(--text-secondary)]'>
-            Saya adalah lulusan Sistem Informasi dari Universitas Dian
-            Nuswantoro dengan fokus utama pada Mobile Development. Saya
-            terbiasa membangun aplikasi menggunakan Flutter, Dart, Kotlin,
-            Android, Firebase, dan REST API, serta memiliki pengalaman
-            pengembangan website menggunakan PHP, Laravel, JavaScript, HTML,
-            CSS, Bootstrap, dan Tailwind CSS.
+            Saya adalah lulusan S1 Sistem Informasi dari Universitas Dian
+            Nuswantoro dengan pengalaman di pengembangan aplikasi mobile,
+            integrasi backend, analisis sistem, pengujian perangkat lunak, dan
+            dukungan operasional IT. Saya membangun aplikasi cross-platform
+            dengan Flutter dan Dart, sistem web dengan PHP dan Laravel, serta
+            mengelola Firebase dan MySQL. Sebagai IT Intern di PT Perkebunan
+            Nusantara I Regional 3, saya menangani maintenance jaringan dan
+            hardware, troubleshooting, monitoring issue SAP, serta mengembangkan
+            website pantauan CCTV dan chatbot Telegram untuk notifikasi tiket
+            GLPI.
           </p>
         </div>
 
@@ -53,11 +57,11 @@ export default function About() {
               Fokus Keahlian
             </h3>
             <p className='font-medium text-[var(--text-primary)]'>
-              Mobile Development sebagai kompetensi utama
+              Software Engineering & IT Support
             </p>
             <p className='mt-1 text-[var(--text-secondary)]'>
-              Didukung kemampuan Web Development, Backend integration, dan
-              desain antarmuka aplikasi.
+              Mobile (Flutter) dan web (Laravel), didukung pengalaman
+              maintenance jaringan, hardware, dan troubleshooting IT.
             </p>
           </div>
         </div>

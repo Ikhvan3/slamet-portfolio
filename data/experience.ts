@@ -31,7 +31,7 @@ export const experiences: Experience[] = [
       'Membantu menyampaikan solusi dan troubleshoot dari permasalahan IT.',
       'Melakukan pengujian terhadap update software atau perangkat yang baru.',
       'Berperan membantu pelaksanaan event/kegiatan internal TI Regional 3.',
-      'Membantu memonitoring issue SAP dan mengelola dashboard pada Excel.',
+      'Membantu memonitoring issue SAP melalui Spreadsheets dan mengelola dashboard pada Excel.',
       'Mengembangkan sistem website pantauan CCTV pada kantor dan kebun.',
       'Mengembangkan chatbot Telegram untuk notifikasi pada sistem ticketing GLPI.',
     ],

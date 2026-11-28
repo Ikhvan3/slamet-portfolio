@@ -24,18 +24,30 @@ export default function About() {
           Tentang Saya
         </h2>
 
-        <div className='max-w-4xl'>
+        <div className='max-w-4xl space-y-5'>
           <p className='text-lg leading-8 text-[var(--text-secondary)]'>
-            Saya adalah lulusan S1 Sistem Informasi dari Universitas Dian
-            Nuswantoro dengan pengalaman di pengembangan aplikasi mobile,
-            integrasi backend, analisis sistem, pengujian perangkat lunak, dan
-            dukungan operasional IT. Saya membangun aplikasi cross-platform
-            dengan Flutter dan Dart, sistem web dengan PHP dan Laravel, serta
-            mengelola Firebase dan MySQL. Sebagai IT Intern di PT Perkebunan
-            Nusantara I Regional 3, saya menangani maintenance jaringan dan
-            hardware, troubleshooting, monitoring issue SAP, serta mengembangkan
-            website pantauan CCTV dan chatbot Telegram untuk notifikasi tiket
-            GLPI.
+            Lulusan S1 Sistem Informasi Universitas Dian Nuswantoro dengan
+            pengalaman dalam dukungan IT, troubleshooting hardware dan
+            software, pemeliharaan jaringan, serta monitoring sistem.
+            Berpengalaman memantau issue SAP melalui Spreadsheets, mengelola
+            dashboard Excel, melakukan pengujian perangkat lunak, dan
+            mengembangkan sistem internal perusahaan.
+          </p>
+          <p className='text-lg leading-8 text-[var(--text-secondary)]'>
+            Memiliki kompetensi dalam pengembangan aplikasi mobile dan web,
+            analisis sistem, integrasi REST API, serta pengelolaan database
+            menggunakan Flutter, Dart, PHP, Laravel, Firebase, dan MySQL.
+            Terlibat dalam proyek EngVenture, VeggieFresh, website penyewaan
+            sound system, dan Qualifa. Pada EngVenture, saya berkontribusi
+            sebagai Flutter Frontend Developer dalam implementasi fitur,
+            integrasi API, debugging, functional testing, dan UAT, serta
+            menghasilkan dua publikasi jurnal terindeks SINTA 3 sebagai penulis
+            pertama dan co-author.
+          </p>
+          <p className='text-lg leading-8 text-[var(--text-secondary)]'>
+            Tertarik berkarier di bidang IT Support, IT Operations, Software
+            Engineering, Programming, Technical Analyst, Web Development, dan
+            pengembangan sistem informasi.
           </p>
         </div>
 
@@ -57,11 +69,11 @@ export default function About() {
               Fokus Keahlian
             </h3>
             <p className='font-medium text-[var(--text-primary)]'>
-              Software Engineering & IT Support
+              IT Support & Operations
             </p>
             <p className='mt-1 text-[var(--text-secondary)]'>
-              Mobile (Flutter) dan web (Laravel), didukung pengalaman
-              maintenance jaringan, hardware, dan troubleshooting IT.
+              Troubleshooting, jaringan, dan monitoring sistem, dilanjutkan
+              pengembangan aplikasi mobile (Flutter) dan web (Laravel).
             </p>
           </div>
         </div>

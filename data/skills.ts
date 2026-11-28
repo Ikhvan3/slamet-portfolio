@@ -5,6 +5,19 @@ export type SkillGroup = {
 
 export const skillGroups: SkillGroup[] = [
   {
+    title: 'IT Support',
+    skills: [
+      'Maintenance Jaringan',
+      'Hardware',
+      'Troubleshooting',
+      'Software Testing',
+      'Monitoring Sistem',
+      'SAP Monitoring (Spreadsheets)',
+      'GLPI Ticketing',
+      'Microsoft Excel',
+    ],
+  },
+  {
     title: 'Mobile Development',
     skills: ['Flutter', 'Dart', 'Kotlin', 'Android'],
   },
@@ -29,18 +42,6 @@ export const skillGroups: SkillGroup[] = [
       'Supabase',
       'REST API',
       'SQL',
-    ],
-  },
-  {
-    title: 'IT Support',
-    skills: [
-      'Maintenance Jaringan',
-      'Hardware',
-      'Troubleshooting',
-      'Software Testing',
-      'SAP Monitoring',
-      'GLPI Ticketing',
-      'Microsoft Excel',
     ],
   },
   {

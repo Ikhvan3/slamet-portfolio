@@ -5,15 +5,16 @@ import { skillGroups } from '@/data/skills';
 
 const profileFacts = {
   name: 'Slamet Ikhvan Nurhana Rifki',
-  role: 'Software Engineer | Flutter & Laravel Developer',
-  focus: 'Mobile & Web Development serta IT Support',
+  role: 'IT Support & Software Developer',
+  focus: 'IT Support dan IT Operations, dilanjutkan Mobile & Web Development',
   education: 'S1 Sistem Informasi, Universitas Dian Nuswantoro (Sep 2022 - April 2026)',
   gpa: '3.76',
-  primaryFocus: 'Pengembangan aplikasi mobile (Flutter) dan web (Laravel)',
+  primaryFocus:
+    'Dukungan IT, troubleshooting hardware dan software, pemeliharaan jaringan, monitoring sistem, monitoring issue SAP melalui Spreadsheets, dashboard Excel',
   additionalCompetence:
-    'Integrasi backend dan REST API, analisis sistem, pengujian perangkat lunak (functional testing, UAT), serta dukungan operasional IT: maintenance jaringan dan hardware, troubleshooting, monitoring issue SAP',
+    'Pengembangan aplikasi mobile dan web (Flutter, Dart, PHP, Laravel), analisis sistem, integrasi REST API, pengelolaan database (Firebase, MySQL), pengujian perangkat lunak (functional testing, UAT)',
   availability:
-    'Terbuka untuk kesempatan magang, pekerjaan, kolaborasi proyek, dan pengembangan aplikasi mobile maupun website.',
+    'Tertarik berkarier di bidang IT Support, IT Operations, Software Engineering, Programming, Technical Analyst, Web Development, dan pengembangan sistem informasi.',
   contact: [
     'Email: ikhvankanaya123@gmail.com',
     'GitHub: https://github.com/Ikhvan3',

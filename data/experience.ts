@@ -22,7 +22,7 @@ export const experiences: Experience[] = [
     organization: 'Teknologi Informasi',
     role: 'Teknologi Informasi Intern',
     employmentType: 'Magang',
-    period: 'Juli 2026 - Oktober 2026',
+    period: 'Juli 2026 - November 2026',
     duration: '4 bulan',
     location: 'Semarang, Indonesia',
     workType: 'Di lokasi',

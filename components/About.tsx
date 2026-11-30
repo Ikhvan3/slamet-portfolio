@@ -28,10 +28,7 @@ export default function About() {
           <p className='text-lg leading-8 text-[var(--text-secondary)]'>
             Lulusan S1 Sistem Informasi Universitas Dian Nuswantoro dengan
             pengalaman dalam dukungan IT, troubleshooting hardware dan
-            software, pemeliharaan jaringan, serta monitoring sistem.
-            Berpengalaman memantau issue SAP melalui Spreadsheets, mengelola
-            dashboard Excel, melakukan pengujian perangkat lunak, dan
-            mengembangkan sistem internal perusahaan.
+            software, serta pemeliharaan jaringan.
           </p>
           <p className='text-lg leading-8 text-[var(--text-secondary)]'>
             Memiliki kompetensi dalam pengembangan aplikasi mobile dan web,

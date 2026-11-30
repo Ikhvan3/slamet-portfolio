@@ -11,10 +11,6 @@ export const skillGroups: SkillGroup[] = [
       'Hardware',
       'Troubleshooting',
       'Software Testing',
-      'Monitoring Sistem',
-      'SAP Monitoring (Spreadsheets)',
-      'GLPI Ticketing',
-      'Microsoft Excel',
     ],
   },
   {

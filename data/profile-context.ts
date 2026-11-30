@@ -10,7 +10,7 @@ const profileFacts = {
   education: 'S1 Sistem Informasi, Universitas Dian Nuswantoro (Sep 2022 - April 2026)',
   gpa: '3.76',
   primaryFocus:
-    'Dukungan IT, troubleshooting hardware dan software, pemeliharaan jaringan, monitoring sistem, monitoring issue SAP melalui Spreadsheets, dashboard Excel',
+    'Dukungan IT, troubleshooting hardware dan software, pemeliharaan jaringan',
   additionalCompetence:
     'Pengembangan aplikasi mobile dan web (Flutter, Dart, PHP, Laravel), analisis sistem, integrasi REST API, pengelolaan database (Firebase, MySQL), pengujian perangkat lunak (functional testing, UAT)',
   availability:

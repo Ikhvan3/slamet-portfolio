@@ -30,8 +30,7 @@ export default function Hero() {
 
           <p className='mt-7 max-w-2xl text-base leading-8 text-[var(--text-secondary)] md:text-lg'>
             Lulusan S1 Sistem Informasi dengan pengalaman dukungan IT,
-            troubleshooting hardware dan software, pemeliharaan jaringan, serta
-            monitoring sistem. Didukung kompetensi pengembangan aplikasi mobile
+            troubleshooting hardware dan software, serta pemeliharaan jaringan. Didukung kompetensi pengembangan aplikasi mobile
             dan web menggunakan Flutter, Dart, PHP, dan Laravel.
           </p>
 
